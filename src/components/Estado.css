@@ -1,0 +1,18 @@
+ .estado {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,.1);
+  transition: transform .2s;
+}
+
+.estado:hover { transform: translateY(-5px); }
+
+.sigla {
+  font-size: 28px;
+  font-weight: bold;
+  color: #2563eb;
+}
+
+.estado h2 { margin: 10px 0; font-size: 20px; }
+.estado p { margin: 0; color: #555; }
